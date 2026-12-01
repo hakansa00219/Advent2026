@@ -140,6 +140,15 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="Advent2026.cpp" />
+    <ClCompile Include="Day1.cpp" />
+    <ClCompile Include="reader.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Day1.h" />
+    <ClInclude Include="reader.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="day1.txt" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

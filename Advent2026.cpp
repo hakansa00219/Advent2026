@@ -1,6 +1,9 @@
 #include <iostream>
-
+#include <fstream>
+#include <string>
+#include "Day1.h"
 int main()
 {
-    std::cout << "Hello World!\n";
+	Day1 day1;
+	day1.Main();
 }
