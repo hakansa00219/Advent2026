@@ -29,17 +29,26 @@ void Day1::Main()
 
 	int counter = 1;
 	int multipleFirstThree = 1;
+	int multipleLastThree = 1;
 	for (const auto& item : sorted)
 	{
 		std::cout << item.first << " : " << item.second << std::endl;
 
-		if (counter > 3) continue;
+		if (counter <= 3) {
+			multipleFirstThree *= stoi(item.first);	
+		}
+		if (counter > sorted.size() - 3) {
+			std::cout << item.first << std::endl;
+			multipleLastThree *= stoi(item.first);
+		}
+			
 
-		multipleFirstThree *= stoi(item.first);
 		counter++;
+		
 	}
 
-	std::cout << multipleFirstThree << std::endl;
+	std::cout << "Part1: " << multipleFirstThree << std::endl;
+	std::cout << "Part2: " << multipleLastThree << std::endl;
 
 	//std::cout << items << std::endl;
 }
