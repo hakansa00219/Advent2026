@@ -22,6 +22,9 @@
     <Filter Include="Day3">
       <UniqueIdentifier>{0470b814-c3e1-4a52-9284-69e291f2509a}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Day4">
+      <UniqueIdentifier>{057f3d2f-f599-46f7-9ebc-c44bb537c8d7}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Advent2026.cpp">
@@ -39,6 +42,9 @@
     <ClCompile Include="day3.cpp">
       <Filter>Day3</Filter>
     </ClCompile>
+    <ClCompile Include="day4.cpp">
+      <Filter>Day4</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="reader.h">
@@ -53,6 +59,9 @@
     <ClInclude Include="day3.h">
       <Filter>Day3</Filter>
     </ClInclude>
+    <ClInclude Include="day4.h">
+      <Filter>Day4</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <Text Include="day1.txt">
@@ -63,6 +72,9 @@
     </Text>
     <Text Include="day3.txt">
       <Filter>Day3</Filter>
+    </Text>
+    <Text Include="day4.txt">
+      <Filter>Day4</Filter>
     </Text>
   </ItemGroup>
 </Project>

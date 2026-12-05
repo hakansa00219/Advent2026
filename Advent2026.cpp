@@ -4,6 +4,7 @@
 #include "Day1.h"
 #include "day2.h"
 #include "day3.h"
+#include "day4.h"
 int main()
 {
 	//Day1 day1;
@@ -12,6 +13,9 @@ int main()
 	//day2 day2;
 	//day2.Main();
 
-	day3 day3;
-	day3.Main();
+	//day3 day3;
+	//day3.Main();
+
+	day4 day4;
+	day4.Main();
 }
